@@ -14,7 +14,7 @@ import { Canvas } from "./Canvas";
 import { useGameController } from "../../middleware/useGameController";
 import { PuzzleDialog } from "./PuzzleDialog";
 import { getSpectacleEncryption } from "../../utils/getSpectacleEncryption";
-import { Save } from "@mui/icons-material";
+import Save  from "@mui/icons-material/Save";
 import { saveGame } from "../../utils/saveGame";
 import { useInputHistory } from "../hooks/useInputHistory";
 

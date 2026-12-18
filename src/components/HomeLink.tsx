@@ -1,4 +1,4 @@
-import { KeyboardArrowLeft } from "@mui/icons-material";
+import  KeyboardArrowLeft  from "@mui/icons-material/KeyboardArrowLeft";
 import { Button } from "@mui/material";
 import { Link } from "@tanstack/react-router";
 

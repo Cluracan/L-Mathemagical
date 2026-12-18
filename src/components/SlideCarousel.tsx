@@ -8,11 +8,9 @@ import {
   Typography,
 } from "@mui/material";
 import { memo, useEffect, useState, type PropsWithChildren } from "react";
-import {
-  FiberManualRecord,
-  KeyboardArrowLeft,
-  KeyboardArrowRight,
-} from "@mui/icons-material";
+import FiberManualRecord from "@mui/icons-material/FiberManualRecord";
+import KeyboardArrowLeft from "@mui/icons-material/KeyboardArrowLeft";
+import KeyboardArrowRight from "@mui/icons-material/KeyboardArrowRight";
 import frame from "../assets/images/frame.webp";
 
 // Types

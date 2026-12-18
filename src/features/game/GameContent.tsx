@@ -84,7 +84,7 @@ export const GameContent = memo(() => {
         <Canvas reportAnimationComplete={reportAnimationComplete} />
       )}
 
-      <Box height={"80vh"} width={"60vw"} sx={{ marginLeft: "2rem" }}>
+      <Box  sx={{height:"80vh" ,width:"60vw", marginLeft: "2rem" }}>
         <GameLog entries={storyLine.slice(-30)} />
         <UserInput
           onChange={handleChange}

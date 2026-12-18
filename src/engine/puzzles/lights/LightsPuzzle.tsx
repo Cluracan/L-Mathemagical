@@ -118,10 +118,10 @@ const LightsDisplay = () => {
     <>
       <Stack
         direction={"row"}
-        width={"80%"}
-        p={{ md: 2, lg: 4 }}
-        m={{ md: 0, lg: 2 }}
         sx={{
+          width:"80%",
+          p:{md:2,lg:4},
+          m:{md:0,lg:2},
           justifyContent: "space-around",
         }}
       >

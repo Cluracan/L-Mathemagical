@@ -132,8 +132,7 @@ export const CalculatorPuzzle = () => {
 
         <Stack
           direction={"row"}
-          width={"90%"}
-          sx={{ justifyContent: "space-between" }}
+          sx={{width:"90%", justifyContent: "space-between" }}
         >
           <PuzzleFeedback
             feedback={[calculatorFeedback.instructions]}

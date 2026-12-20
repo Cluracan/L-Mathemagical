@@ -11,6 +11,7 @@ import { simulateHandleMove } from "./simulateHandleMove";
 import { roomRegistry } from "../../world/roomRegistry";
 import type { KeyId } from "../../../assets/data/itemData";
 import { computerNPC } from "./computerNPC";
+import { helpFeedback } from "../../actions/handleHelp";
 
 // Types
 interface ComputerSimulationArgs {
@@ -58,6 +59,7 @@ const commandHandlers = {
   drink: handleDeny,
   drop: handleDeny,
   get: handleDeny,
+  help: simulateHandleHelp,
   inventory: handleDeny,
   look: simulateHandleLook,
   move: simulateHandleMove,
@@ -92,7 +94,7 @@ function simulateHandleUse(args: CommandArgs) {
       draft.currentLocation = initialComputerState.currentLocation;
     } else {
       draft.feedback[recursionLevel].push(
-        `The message on the screen reads:-\n\n\t\tERROR: Out of memory at recursion level ${String(recursionLevel + 1)}`
+        `The message on the screen reads:-\n\n\t\tERROR: Out of memory at recursion level ${String(recursionLevel + 1)}`,
       );
     }
   });
@@ -104,12 +106,22 @@ function simulateHandleLook(args: CommandArgs) {
     const recursionLevel = draft.recursionLevel;
     if (!target) {
       const roomDescription = roomRegistry.getLongDescription(
-        draft.currentLocation
+        draft.currentLocation,
       );
       draft.feedback[recursionLevel].push(roomDescription);
     } else {
       draft.feedback[recursionLevel].push(computerFeedback.failureMessage.look);
     }
+  });
+}
+
+function simulateHandleHelp(args: CommandArgs) {
+  const { computerState, target } = args;
+  return produce(computerState, (draft) => {
+    const recursionLevel = draft.recursionLevel;
+    draft.feedback[recursionLevel].push(
+      target === "commands" ? helpFeedback.commands : helpFeedback.general,
+    );
   });
 }
 

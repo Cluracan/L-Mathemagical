@@ -4,7 +4,7 @@ import { runPuzzleTriggers } from "../puzzles/runPuzzleTriggers";
 import type { HandleCommand } from "../dispatchCommand";
 import { withPipeline } from "../pipeline/withPipeline";
 
-const helpFeedback = {
+export const helpFeedback = {
   general:
     "HOW TO PLAY\n\nMove: Type a direction like NORTH (N), UP (U), or DOWN (D)\n\nExplore: type LOOK to describe your surroundings or EXAMINE [object] to inspect something more closely\n\nInteract: Use simple two word commands like GET KEY or USE KEY\n\nCheck gear: type INVENTORY or INV to see what you're carrying\n\nType HELP COMMANDS for a full list",
   commands:

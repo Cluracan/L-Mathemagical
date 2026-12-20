@@ -6,6 +6,7 @@ const commandDictionary: Record<Command, string[]> = {
   drink: ["drink", "quaff", "swig", "sip"],
   drop: ["drop", "throw"],
   get: ["get", "pick", "grab", "take"],
+  help: ["help"],
   inventory: ["inv", "inventory"],
   look: ["look", "search", "examine", "read"],
   move: ["go", "walk", "run"],

@@ -11,6 +11,7 @@ import { handleBudge } from "./actions/handleBudge";
 import { handleDrink } from "./actions/handleDrink";
 import { handleSay } from "./actions/handleSay";
 import { handleSwim } from "./actions/handleSwim";
+import { handleHelp } from "./actions/handleHelp";
 
 interface CommandArgs {
   command: Command;
@@ -24,6 +25,7 @@ const commandHandlers = {
   drink: handleDrink,
   drop: handleDrop,
   get: handleGet,
+  help: handleHelp,
   inventory: handleInventory,
   look: handleLook,
   move: handleMove,

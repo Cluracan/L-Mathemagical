@@ -6,9 +6,9 @@ import { withPipeline } from "../pipeline/withPipeline";
 
 export const helpFeedback = {
   general:
-    "To move: Type a direction like NORTH (N), UP (U), or DOWN (D)\n\nTo explore: LOOK describes your surroundings, EXAMINE [object] inspects an item more closely\n\nTo interact: Use commands like GET KEY or USE KEY\n\nCheck gear: type INVENTORY or INV to see what you're carrying\n\nType HELP COMMANDS for a full list",
+    "Getting about     n, e, s, w, up (u), down (d)\nLooking around    look, examine lamp\nHandling things   get key, use key\nYour belongings   inventory (inv)\nSpeaking aloud    say hello\n\nFor a full list, type: help commands",
   commands:
-    "Movement: NORTH (N), EAST (E), SOUTH (S), WEST (W), UP (U), DOWN (D), IN, OUT, ...\n\nObservation: LOOK, EXAMINE, INVENTORY (INV)\n\nItems GET, USE, DROP, DRINK, MOVE",
+    "MOVING\tnorth (n), east (e), south (s), west (w), up (u), down (d), in, out\n\nLOOKING\tlook, examine [thing], inventory (inv)\n\nDOING\tget [thing], drop [thing], use [thing], drink [thing], move [thing]\n\nSPEAKING\tsay [words]\n\t\tSome things only happen when spoken aloud...",
 } as const;
 
 const getHelp: PipelineFunction = (payload) => {

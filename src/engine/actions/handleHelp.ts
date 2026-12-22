@@ -8,7 +8,7 @@ export const helpFeedback = {
   general:
     "Getting about     n, e, s, w, up (u), down (d)\nLooking around    look, examine lamp\nHandling things   get key, use key\nYour belongings   inventory (inv)\nSpeaking aloud    say hello\n\nFor a full list, type: help commands",
   commands:
-    "MOVING\tnorth (n), east (e), south (s), west (w), up (u), down (d), in, out\n\nLOOKING\tlook, examine [thing], inventory (inv)\n\nDOING\tget [thing], drop [thing], use [thing], drink [thing], move [thing]\n\nSPEAKING\tsay [words]\n\t\tSome things only happen when spoken aloud...",
+    "MOVING      north (n), east (e), south (s), west (w), up (u), down (d), in, out\n\nLOOKING     look, examine [thing], inventory (inv)\n\nDOING       get [thing], drop [thing], use [thing], drink [thing], move [thing]\n\nSPEAKING    say [words]\n            Some things only happen when spoken aloud...",
 } as const;
 
 const getHelp: PipelineFunction = (payload) => {
